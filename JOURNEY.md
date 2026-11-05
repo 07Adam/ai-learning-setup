@@ -39,10 +39,18 @@ flowchart TB
         obsm["Obsidian mobile"]
     end
 
+    subgraph models["🧠 Models (API)"]
+        claudem["Claude<br/>main model"]
+        ds["DeepSeek<br/>fallback model"]
+    end
+
     me --> claude
     me --> hermes
     rules -. guides .-> claude
     rules -. guides .-> hermes
+    claude --> claudem
+    hermes --> claudem
+    hermes -.->|"when Claude hits a limit"| ds
     claude <-->|"reads / writes"| vault
     hermes <-->|"reads / writes"| vault
     vault -->|"read-only"| app
@@ -58,6 +66,8 @@ flowchart TB
 | **Obsidian** | My "second brain": every topic I learn is saved and explained, so I can come back to it |
 | **Claude Code** | Mentor for C, Linux and git; explains, reviews, gives hints |
 | **Hermes Agent** | Assistant that organizes notes, tracks deadlines and remembers how I work |
+| **Claude (API)** | The main model that thinks behind my assistant |
+| **DeepSeek (API)** | Fallback model: when the main model hits a daily limit, my assistant keeps working |
 | **CLAUDE.md** | One rules file that tells every agent where things belong and what it must never do |
 | **second-brain-app** | My own iPhone app: deadline countdown and grades straight from my notes |
 | **Tailscale** | Private network between my laptop and phone; nothing is open to the internet |
@@ -71,3 +81,4 @@ flowchart TB
 | Oct 2026 | Set up Hermes Agent with rules, skills and memory | An agent needs rules and memory, otherwise it repeats the same mistakes every session |
 | Nov 2026 | Built second-brain-app: my own iPhone app reading my notes | How a PWA is installed on a phone, and why offline mode needs a service worker |
 | Nov 2026 | Synced the vault to my iPhone for free over Tailscale | A private network is safer than opening a port to the internet |
+| Nov 2026 | Added a second model (DeepSeek) as an automatic fallback for my assistant | One model is a single point of failure — the fallback keeps my system alive. And an API key belongs in a local `.env` file, never in git |
