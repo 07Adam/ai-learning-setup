@@ -8,7 +8,7 @@ to learn faster, stay organized and make my everyday life easier.
 ## 👋 About me
 
 - First-year Informatics student at TUKE (Košice, Slovakia)
-- Learning: C, Linux, git, [doplň]
+- Learning: C, Linux, git and Node.js — plus how to work with AI tools without letting them do the thinking for me
 - Goal: become a software developer and work with AI
 - GitHub: [@07Adam](https://github.com/07Adam)
 
@@ -64,13 +64,10 @@ flowchart TB
 
 ## 📈 Journey
 
-<!-- Nový záznam = nový riadok. Dátumy skontroluj, ja som ich vyčítal z vaultu. -->
-
 | When | What I did | What I learned |
 |---|---|---|
-| Oct 2026 | Started an Obsidian vault for school and connected Claude Code | [doplň vlastnými slovami] |
-| Oct 2026 | Published my first repo, [linux-notes](https://github.com/07Adam/linux-notes) | [doplň] |
-| Oct 2026 | Set up Hermes Agent with rules, skills and memory | [doplň] |
-| Nov 2026 | Built second-brain-app: my own iPhone app reading my notes | [doplň] |
-| Nov 2026 | Synced the vault to my iPhone for free over Tailscale | [doplň] |
-| [dátum] | [čo som spravil] | [čo som sa naučil] |
+| Oct 2026 | Started an Obsidian vault for school and connected Claude Code | A note is only worth something if I write it in my own words — copying is not learning |
+| Oct 2026 | Published my first repo, [linux-notes](https://github.com/07Adam/linux-notes) | A README and a .gitignore are part of the work, not optional extras |
+| Oct 2026 | Set up Hermes Agent with rules, skills and memory | An agent needs rules and memory, otherwise it repeats the same mistakes every session |
+| Nov 2026 | Built second-brain-app: my own iPhone app reading my notes | How a PWA is installed on a phone, and why offline mode needs a service worker |
+| Nov 2026 | Synced the vault to my iPhone for free over Tailscale | A private network is safer than opening a port to the internet |
