@@ -14,7 +14,7 @@ to learn faster, stay organized and make my everyday life easier.
 
 ## 🧭 My rules for working with AI
 
-1. **School code is mine.** For assignments, AI only reviews my logic and gives hints. It never writes the solution.
+1. **School code is mine.** For assignments, AI reviews my logic and gives hints — nothing more. I type every line myself, and no school assignment or solution ever appears in this repo.
 2. **Notes in my own words.** If I can't explain it, I don't understand it yet.
 3. **AI is a mentor, not a shortcut.** I ask "why?" more often than "write this for me".
 4. **Private stays private.** School solutions, passwords and personal notes never go public.
