@@ -1,0 +1,16 @@
+# Obsidian local settings and cache
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# Secrets – never commit
+.env
+*.key
+.credentials.json
+
+# School task template stays in my private vault only
+vault-template/05 - Šablóny/Šablóna - riešenie úlohy.md
+
+# OS junk
+.DS_Store
+Thumbs.db
