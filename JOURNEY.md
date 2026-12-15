@@ -23,31 +23,34 @@ to learn faster, stay organized and make my everyday life easier.
 
 ```mermaid
 flowchart TB
-    me(["👤 Me"])
+    me(["Me"])
 
     subgraph laptop["💻 Laptop · Ubuntu Linux"]
-        rules["📜 CLAUDE.md<br/>rules for both agents"]
-        claude["🤖 Claude Code<br/>coding mentor in the terminal"]
-        hermes["🪽 Hermes Agent<br/>notes · deadlines · skills · memory"]
-        vault[("🧠 Obsidian vault<br/>school · concepts · projects")]
-        app["⚙️ second-brain-app<br/>Node.js server · systemd"]
-        dav["🔄 Vault sync<br/>rclone WebDAV · systemd"]
+        rules["<b>CLAUDE.md</b><br/>rules for<br/>my agents"]
+        skills["<b>Skills</b><br/>security · design<br/>quality checks"]
+        claude["<b>Claude Code</b><br/>coding mentor<br/>in the terminal"]
+        hermes["<b>Hermes Agent</b><br/>notes · deadlines<br/>memory"]
+        vault[("<b>Obsidian vault</b><br/>my second brain")]
+        app["<b>second-brain-app</b><br/>Node.js server"]
+        dav["<b>Vault sync</b><br/>rclone WebDAV"]
     end
 
     subgraph phone["📱 iPhone"]
-        pwa["Home-screen app (PWA)<br/>deadlines · grades · works offline"]
-        obsm["Obsidian mobile"]
+        pwa["<b>Home-screen app</b><br/>deadlines · grades<br/>works offline"]
+        obsm["<b>Obsidian</b><br/>mobile"]
     end
 
-    subgraph models["🧠 Models (API)"]
-        claudem["Claude<br/>main model"]
-        ds["DeepSeek<br/>fallback model"]
+    subgraph models["☁️ Models (API)"]
+        claudem["<b>Claude</b><br/>main model"]
+        ds["<b>DeepSeek</b><br/>fallback model"]
     end
 
     me --> claude
     me --> hermes
     rules -. guides .-> claude
     rules -. guides .-> hermes
+    skills -. used by .-> claude
+    skills -. used by .-> hermes
     claude --> claudem
     hermes --> claudem
     hermes -.->|"when Claude hits a limit"| ds
@@ -71,6 +74,25 @@ flowchart TB
 | **CLAUDE.md** | One rules file that tells every agent where things belong and what it must never do |
 | **second-brain-app** | My own iPhone app: deadline countdown and grades straight from my notes |
 | **Tailscale** | Private network between my laptop and phone; nothing is open to the internet |
+| **Skills** | Reusable checklists for my agents: security review, design review, web quality audit |
+
+## 🧩 How I use skills
+
+A skill is a ready-made set of instructions an agent loads for one kind of job.
+I use them so the AI checks my work the same careful way every time, and so I learn
+what a professional would look at.
+
+- **Security first.** Before a website or a database goes live, a security skill reviews it:
+  can someone get into the database, are secrets kept out of the code, are forms and
+  HTTP headers safe. I read every finding and ask *why* it is a risk before anything is fixed.
+- **Two sessions, two roles.** One AI session builds the page, a second one only guards
+  security and never touches the design. They never edit the same file.
+- **One design skill at a time.** Mixing several design skills gives a generic "AI template"
+  look, so every phase gets exactly one.
+- **Audit before fixing.** Every review first lists the problems (file, line, why),
+  and changes happen only after I agree. That is where I learn the most.
+
+I use AI for the harder parts I don't know yet or want to learn, not to skip the learning.
 
 ## 📈 Journey
 
@@ -82,3 +104,5 @@ flowchart TB
 | Nov 2026 | Built second-brain-app: my own iPhone app reading my notes | How a PWA is installed on a phone, and why offline mode needs a service worker |
 | Nov 2026 | Synced the vault to my iPhone for free over Tailscale | A private network is safer than opening a port to the internet |
 | Nov 2026 | Added a second model (DeepSeek) as an automatic fallback for my assistant | One model is a single point of failure — the fallback keeps my system alive. And an API key belongs in a local `.env` file, never in git |
+| Nov 2026 | Started building websites for small local businesses, with a security check before every launch | Security is part of the job, not a bonus: a database or a form is the first thing an attacker tries |
+| Dec 2026 | Added a personal cloud agent (Muse) that looks for student IT jobs every week, even when my laptop is off | A laptop agent stops when the laptop does; some jobs need an agent that keeps running |
