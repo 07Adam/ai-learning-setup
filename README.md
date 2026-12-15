@@ -15,7 +15,7 @@ I started working with AI agents in autumn 2026. Very quickly I saw that an AI c
 homework, but then I learn nothing. So I set clear rules for it and turned it into a mentor.
 This repo shows how that system works and what I learned while building it.
 
-- **Learning:** C, Linux, git, JavaScript and Node.js, and how to work with AI tools well
+- **Learning:** C, Linux and git, and how to work with AI tools well
 - **Goal:** become a software developer and work with AI
 - **Profile:** [@07Adam](https://github.com/07Adam)
 
